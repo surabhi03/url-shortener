@@ -13,18 +13,18 @@ Create and activate a Python virtual environment (venv)
 Install and verify Flask setup
 
 Steps Followed
-1️⃣ Create Project Folder
+Create Project Folder
 mkdir url_shortener
 cd url_shortener
 
-2️⃣ Create Virtual Environment
+Create Virtual Environment
 python3 -m venv venv
 source venv/bin/activate
 
-3️⃣ Install Flask
+Install Flask
 pip install flask
 
-4️⃣ Verify Installation
+Verify Installation
 which flask
 pip show flask
 
